@@ -952,3 +952,44 @@ Increase the number of iterations (max_iter) or scale the data as shown in:
               n_jobs=-1, num_leaves=90, random_state=123, reg_alpha=0.0005,
               reg_lambda=0.1)
 2026-04-22 21:19:33,406:INFO:tune_model() successfully completed......................................
+2026-04-22 22:35:23,414:INFO:Initializing plot_model()
+2026-04-22 22:35:23,414:INFO:plot_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x000001B09482D850>, estimator=LGBMRegressor(bagging_fraction=0.7, bagging_freq=6, feature_fraction=0.5,
+              min_child_samples=66, min_split_gain=0.4, n_estimators=90,
+              n_jobs=-1, num_leaves=90, random_state=123, reg_alpha=0.0005,
+              reg_lambda=0.1), plot=error, scale=1, save=False, fold=None, fit_kwargs=None, plot_kwargs=None, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2026-04-22 22:35:23,415:INFO:Checking exceptions
+2026-04-22 22:35:23,428:INFO:Preloading libraries
+2026-04-22 22:35:23,483:INFO:Copying training dataset
+2026-04-22 22:35:23,484:INFO:Plot type: error
+2026-04-22 22:35:24,145:INFO:Fitting Model
+2026-04-22 22:35:24,145:INFO:Scoring test/hold-out set
+2026-04-22 22:35:24,147:INFO:[LightGBM] [Warning] feature_fraction is set=0.5, colsample_bytree=1.0 will be ignored. Current value: feature_fraction=0.5
+2026-04-22 22:35:24,147:INFO:[LightGBM] [Warning] bagging_fraction is set=0.7, subsample=1.0 will be ignored. Current value: bagging_fraction=0.7
+2026-04-22 22:35:24,147:INFO:[LightGBM] [Warning] bagging_freq is set=6, subsample_freq=0 will be ignored. Current value: bagging_freq=6
+2026-04-22 22:35:24,171:INFO:[LightGBM] [Warning] feature_fraction is set=0.5, colsample_bytree=1.0 will be ignored. Current value: feature_fraction=0.5
+2026-04-22 22:35:24,171:INFO:[LightGBM] [Warning] bagging_fraction is set=0.7, subsample=1.0 will be ignored. Current value: bagging_fraction=0.7
+2026-04-22 22:35:24,172:INFO:[LightGBM] [Warning] bagging_freq is set=6, subsample_freq=0 will be ignored. Current value: bagging_freq=6
+2026-04-22 22:35:25,056:INFO:Visual Rendered Successfully
+2026-04-22 22:35:25,182:INFO:plot_model() successfully completed......................................
+2026-04-22 22:36:11,975:INFO:Initializing plot_model()
+2026-04-22 22:36:11,975:INFO:plot_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x000001B09482D850>, estimator=LGBMRegressor(bagging_fraction=0.7, bagging_freq=6, feature_fraction=0.5,
+              min_child_samples=66, min_split_gain=0.4, n_estimators=90,
+              n_jobs=-1, num_leaves=90, random_state=123, reg_alpha=0.0005,
+              reg_lambda=0.1), plot=feature, scale=1, save=False, fold=None, fit_kwargs=None, plot_kwargs=None, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2026-04-22 22:36:11,975:INFO:Checking exceptions
+2026-04-22 22:36:11,986:INFO:Preloading libraries
+2026-04-22 22:36:12,011:INFO:Copying training dataset
+2026-04-22 22:36:12,011:INFO:Plot type: feature
+2026-04-22 22:36:12,014:WARNING:No coef_ found. Trying feature_importances_
+2026-04-22 22:36:12,287:INFO:Visual Rendered Successfully
+2026-04-22 22:36:12,526:INFO:plot_model() successfully completed......................................
+2026-04-22 22:36:55,169:INFO:Initializing predict_model()
+2026-04-22 22:36:55,169:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x000001B09482D850>, estimator=LGBMRegressor(bagging_fraction=0.7, bagging_freq=6, feature_fraction=0.5,
+              min_child_samples=66, min_split_gain=0.4, n_estimators=90,
+              n_jobs=-1, num_leaves=90, random_state=123, reg_alpha=0.0005,
+              reg_lambda=0.1), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001B09492A0C0>)
+2026-04-22 22:36:55,169:INFO:Checking exceptions
+2026-04-22 22:36:55,169:INFO:Preloading libraries
+2026-04-22 22:36:55,331:WARNING:c:\Users\96654\Desktop\2026\SDAIA-Bootcamp\student-extra-ex\ML\.venv\Lib\site-packages\sklearn\metrics\_regression.py:483: FutureWarning: 'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+  warnings.warn(
+
